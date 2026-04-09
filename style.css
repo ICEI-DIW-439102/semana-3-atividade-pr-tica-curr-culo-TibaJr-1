@@ -1,0 +1,170 @@
+:root {
+    --beige-bg: #e6f0fb;
+    --text-dark: #1e3553;
+    --text-light: #5e7796;
+    --accent-line: #b8cee8;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #d7e5f4;
+    font-family: 'Lora', serif; 
+    color: var(--text-dark);
+    line-height: 1.6;
+    padding: 0;
+    min-height: 100vh;
+}
+
+.resume-container {
+    width: 100%;
+    max-width: none;
+    margin: 0;
+    background-color: #f9fcff;
+    box-shadow: none;
+    min-height: 100vh;
+}
+
+.header {
+    background-color: var(--beige-bg);
+    padding: 60px 40px 40px 340px; 
+}
+
+.header h1 {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 400;
+    letter-spacing: 4px;
+    font-size: 2.2rem;
+}
+
+.job-title {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 700;
+    color: var(--text-dark);
+    margin-bottom: 20px;
+}
+
+.contact-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    font-size: 0.85rem;
+    color: var(--text-light);
+    font-family: 'Montserrat', sans-serif;
+}
+
+.main-content {
+    display: flex;
+}
+
+.sidebar {
+    width: 300px;
+    background-color: var(--beige-bg);
+    padding: 0 40px 40px 40px;
+    margin-top: -180px; }
+
+.profile-img img {
+    width: 100%;
+    height: auto;
+    margin-bottom: 30px;
+    border: 1px solid #fff;
+}
+
+.summary {
+    position: relative;
+    margin-bottom: 40px;
+    font-style: italic;
+    color: #496585;
+    font-size: 0.9rem;
+}
+
+.summary p {
+    position: relative;
+    z-index: 1;
+}
+
+.sidebar h3 {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 0.9rem;
+    letter-spacing: 2px;
+    border-bottom: 1px solid var(--accent-line);
+    margin-bottom: 15px;
+    padding-bottom: 5px;
+}
+
+.sidebar ul {
+    list-style: none;
+    font-size: 0.85rem;
+    margin-bottom: 30px;
+}
+
+.sidebar li {
+    margin-bottom: 8px;
+}
+
+.languages li span {
+    color: var(--text-light);
+}
+
+.experience-education {
+    flex: 1;
+    padding: 40px;
+}
+
+.section-title {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 1rem;
+    letter-spacing: 3px;
+    border-bottom: 2px solid var(--text-dark);
+    margin-bottom: 25px;
+    display: inline-block;
+    padding-bottom: 3px;
+}
+
+.item {
+    margin-bottom: 30px;
+}
+
+.item-header {
+    display: flex;
+    justify-content: space-between;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 0.95rem;
+}
+
+.subtitle {
+    font-size: 0.85rem;
+    color: #527098;
+    margin-bottom: 10px;
+}
+
+.details {
+    padding-left: 15px;
+    font-size: 0.85rem;
+    color: #496585;
+}
+
+.details li {
+    margin-bottom: 10px;
+}
+
+.details-text {
+    font-size: 0.85rem;
+    color: #496585;
+}
+
+@media (max-width: 768px) {
+    .main-content {
+        flex-direction: column;
+    }
+    .sidebar {
+        width: 100%;
+        margin-top: 0;
+    }
+    .header {
+        padding: 40px;
+    }
+}
